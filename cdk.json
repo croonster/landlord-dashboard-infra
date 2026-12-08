@@ -1,0 +1,8 @@
+{
+  "app": "npx tsx bin/app.ts",
+  "context": {
+    "githubOwner": "croonster",
+    "alertEmail": "",
+    "@aws-cdk/core:defaultCrossStackReferences": "strong"
+  }
+}
